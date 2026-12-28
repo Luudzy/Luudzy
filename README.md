@@ -1,204 +1,98 @@
-<div align="center">
+<!-- Original profile visuals in ./profile-assets/ — no external scripts. -->
+<p align="center">
+  <img src="./profile-assets/luudzy-hero.svg" width="100%" alt="Luiz Henrique — desenvolvedor, designer e estudante de Jogos Digitais. Software de alto desempenho, jogos e IA." />
+</p>
 
-# Luiz Henrique
+<p align="center">
+  <a href="#projetos-em-destaque">Projetos</a> &nbsp;·&nbsp;
+  <a href="#engenharia-com-evidências">Engenharia</a> &nbsp;·&nbsp;
+  <a href="#tecnologias">Tecnologias</a> &nbsp;·&nbsp;
+  <a href="#atividade-no-github">GitHub</a>
+</p>
 
-**Developer • Designer • Game Dev Student**
+## Sobre mim
 
-Programação, jogos, ferramentas, IA aplicada e a obsessão ocasional por fazer hardware entregar mais do que deveria.
+Sou **Luiz Henrique**, desenvolvedor, designer gráfico desde 2020 e estudante de Jogos Digitais na **Fatec Americana**, com formação em Desenvolvimento de Sistemas.
 
-<br>
+Gosto de transformar problemas reais em software: navegadores mais eficientes, ferramentas de IA que aproveitam melhor a GPU, sistemas multiplayer mais estáveis e interfaces que dão gosto de usar.
 
-<img src="https://komarev.com/ghpvc/?username=Luudzy&style=flat-square&label=Profile+views" />
+> Fazer funcionar é só o começo. Depois é hora de medir, entender e melhorar.
 
-</div>
+## Projetos em destaque
 
----
+| Projeto | O que estou construindo |
+| :--- | :--- |
+| **Ferrum Browser** <br><sub>Rust · Chromium/CEF · Windows</sub> | Navegador experimental com foco em eficiência de memória, gerenciamento de recursos, arquitetura nativa e experiência de uso moderna. **Em desenvolvimento.** |
+| **[Skyrim Everbound](https://github.com/Luudzy/SkyrimEverbound)** <br><sub>C++ · Multiplayer · Networking</sub> | Fork independente de Skyrim Together Reborn, voltado à estabilidade de campanhas cooperativas, sincronização de combate, inventário e progressão. |
+| **[ComfyUI Blackwell](https://github.com/Luudzy/ComfyUI-Blackwell)** <br><sub>Python · PyTorch · CUDA · Blackwell</sub> | Fork experimental para otimizar a inferência de modelos em GPUs NVIDIA Blackwell, com perfis de execução e benchmarks documentados. |
+| **[AnimeScaler](https://github.com/Luudzy/AnimeScaler)** <br><sub>WebGPU · ONNX Runtime · GPU Computing</sub> | Extensão de upscale de vídeo voltada a anime, com processamento no navegador e backends locais experimentais. |
+| **[Fast ONNX Upscaler Web](https://github.com/Luudzy/fast-onnx-upscaler-web)** <br><sub>Flask · ONNX · DirectML</sub> | Interface para super-resolução de imagens com aceleração local por GPU, processamento em tiles e comparação antes/depois. |
 
-## 👋 Sobre mim
+**Outras pesquisas em andamento:** AEVRYN (IA aplicada ao desenvolvimento de software), DWM Optimizer (investigação de composição gráfica no Windows) e experimentos de aprendizado de máquina e redução do consumo de recursos.
 
-Sou estudante de **Jogos Digitais na Fatec Americana**, formado em Desenvolvimento de Sistemas e trabalho com design gráfico desde 2020.
+<details>
+<summary><b>Mais projetos e experiências</b></summary>
 
-Gosto principalmente de criar projetos que resolvem algum problema que eu mesmo tenho — desde ferramentas para jogos até navegadores leves e modelos de upscaling.
+- **Zenkai** — experimentos de super-resolução neural para anime e modelos leves.
+- **[LoL Discord Bot](https://github.com/Luudzy/lol-discord-bot)** — estatísticas e análise de desempenho de jogadores via Riot Games API.
+- **BSK.GG / Basilisk e-Sports** — conceitos de dashboards de scouting e análise competitiva.
+- **Game development** — gameplay systems, design de jogos, multiplayer, UI e ferramentas de desenvolvimento.
 
-Normalmente meus projetos seguem mais ou menos esse ciclo:
+</details>
 
-**tenho uma ideia → faço funcionar → descubro 30 problemas → otimizo → refaço metade → repito**
+## Engenharia com evidências
 
-Atualmente tenho estudado bastante **desenvolvimento de software, processamento de imagens, IA, otimização e game development**.
+Não me interessa apenas dizer que um software ficou mais rápido. Quero saber **quanto, por quê e em quais condições**.
 
----
+<p align="center">
+  <a href="https://github.com/Luudzy/ComfyUI-Blackwell/blob/main/docs/PERFORMANCE.md">
+    <img src="./profile-assets/blackwell-benchmark.svg" width="100%" alt="Benchmark publicado de Anima na RTX 5060 8 GB: ComfyUI Portable 70,2–70,6 s; Blackwell BALANCED 43,4–43,9 s. Aproximadamente 1,6 vezes a velocidade neste workflow. BALANCED não é bit-exact." />
+  </a>
+</p>
 
-## 🔨 O que estou construindo
+[Metodologia e dados do benchmark](https://github.com/Luudzy/ComfyUI-Blackwell/blob/main/docs/BENCHMARKING.md) · [Relatório de desempenho](https://github.com/Luudzy/ComfyUI-Blackwell/blob/main/docs/PERFORMANCE.md)
 
-### Zenkai
+## Tecnologias
 
-Modelo e pipeline de **upscaling voltado para anime**.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,cpp,c,py,cs,js,html,css,git,github,pytorch,godot,ps,figma&amp;perline=7&amp;theme=dark" alt="Rust, C++, C, Python, C#, JavaScript, HTML, CSS, Git, GitHub, PyTorch, Godot, Photoshop e Figma" />
+</p>
 
-A ideia do projeto é conseguir melhorar imagens e vídeos mantendo modelos pequenos e rápidos o suficiente para rodar até em hardware mais limitado.
+| Sistemas &amp; performance | IA &amp; gráficos | Desenvolvimento &amp; design |
+| :--- | :--- | :--- |
+| Rust, C/C++, Win32, CEF | PyTorch, CUDA, ONNX, TensorRT, DirectML | Godot, C#, JavaScript, Photoshop, Figma |
+| Profiling, RAM/VRAM, arquitetura | Computer vision, WebGPU, ROCm, inferência | Game systems, UX/UI, ferramentas |
 
-Tenho trabalhado com:
-
-- PyTorch
-- ONNX
-- ONNX Runtime
-- ROCm
-- DirectML
-- FP16
-- treinamento de modelos
-- processamento de imagens
-- benchmark de qualidade e desempenho
-
-Um dos maiores focos do projeto é experimentar otimizações para **GPUs AMD**, principalmente hardware que normalmente recebe pouco suporte para IA.
-
----
-
-### FeatherBrowser
-
-Um navegador experimental criado com uma proposta simples:
-
-> **ser leve sem parecer um navegador de 2008.**
-
-O projeto busca reduzir uso de memória e processos desnecessários mantendo uma interface moderna.
-
-Algumas coisas que venho experimentando nele:
-
-- interface minimalista
-- modo escuro
-- otimização de RAM
-- integração com MPV
-- yt-dlp
-- carregamento de páginas
-- arquitetura mais enxuta
-
----
-
-### BSK.GG
-
-Projeto de análise para **League of Legends**.
-
-Nasceu da minha experiência com competitivo e da vontade de transformar dados de partidas em informações realmente úteis.
-
-O projeto trabalha com ideias como:
-
-- histórico de partidas
-- desempenho por campeão
-- comparação entre jogadores
-- gráficos
-- heatmaps
-- scouting
-- dashboards
-- análise de performance
-
-Também é ligado à **Basilisk e-Sports**, projeto de equipe que mantenho há alguns anos.
-
----
-
-## 🎮 Game Development
-
-Na faculdade e em projetos pessoais tenho trabalhado com:
-
-`JavaScript` · `Phaser` · `Node.js` · `C#` · `HTML` · `CSS`
-
-Tenho interesse principalmente em:
-
-- gameplay systems
-- IA para jogos
-- multiplayer
-- ferramentas para jogos
-- UI
-- otimização
-- sistemas de progressão
-
----
-
-## 🛠️ Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,python,cs,html,css,nodejs,flask,git,github,pytorch,figma,photoshop" />
-
-</div>
-
----
-
-## 📊 GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Luudzy&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luudzy&layout=compact&hide_border=true&theme=transparent" />
-
-</div>
-
----
-
-## 🧪 Algumas coisas que gosto de mexer
+## Como eu trabalho
 
 ```text
-Image Processing          ███████████████████░
-Software Development      ██████████████████░░
-Game Development          █████████████████░░░
-Performance / Hardware    ██████████████████░░
-UI / Graphic Design       ████████████████░░░░
-Machine Learning          ███████████████░░░░░
+Ideia → Protótipo → Testes → Benchmark → Otimização → Iteração
 ```
 
-Não são níveis oficiais nem nada muito sério.
+- **Desempenho:** perfilamento, métricas reproduzíveis e comparação com baselines.
+- **Qualidade:** testes automatizados e validação em cenários reais.
+- **Design:** clareza visual, experiência de uso e atenção aos detalhes.
+- **Hardware:** interesse em GPU computing, frametime, eficiência, overclock e undervolt.
 
-Só um resumo das áreas em que normalmente acabo gastando minhas madrugadas.
+## Atividade no GitHub
 
----
+<p align="center">
+  <a href="https://github.com/Luudzy">
+    <img src="https://github-readme-stats.vercel.app/api?username=Luudzy&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=101827&amp;title_color=81E8D1&amp;text_color=DDE7F9&amp;icon_color=879BFF&amp;border_color=34435A&amp;border_radius=10" height="155" alt="Estatísticas públicas do GitHub de Luudzy" />
+  </a>
+  <a href="https://github.com/Luudzy?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luudzy&amp;layout=compact&amp;langs_count=6&amp;bg_color=101827&amp;title_color=81E8D1&amp;text_color=DDE7F9&amp;border_color=34435A&amp;border_radius=10" height="155" alt="Linguagens mais usadas nos repositórios públicos de Luudzy" />
+  </a>
+</p>
 
-## 💻 Também gosto de hardware
-
-Boa parte do que aprendi sobre otimização veio tentando extrair mais desempenho do meu próprio PC.
-
-Acabei entrando bastante em assuntos como:
-
-`Overclock` · `Undervolt` · `RAM Tuning` · `GPU Computing` · `Frametime` · `VRAM` · `ROCm` · `Performance`
-
-Isso também influencia bastante como desenvolvo meus projetos: tento evitar simplesmente resolver problemas jogando mais hardware em cima deles.
-
----
-
-## 📚 Atualmente estudando
-
-- Computer Vision
-- Super Resolution
-- otimização de modelos
-- GPU Computing
-- ROCm
-- WebGPU
-- desenvolvimento de jogos
-- sistemas multiplayer
-- arquitetura de software
+<p align="center">
+  <a href="https://github.com/Luudzy?tab=repositories">Explorar repositórios públicos</a> ·
+  <a href="https://github.com/Luudzy">Ver perfil e contribuições</a>
+</p>
 
 ---
 
-## 🧩 Um pouco da minha lógica
-
-```python
-def projeto():
-    ideia()
-    implementar()
-
-    while True:
-        testar()
-        encontrar_problema()
-        corrigir()
-        otimizar()
-
-        if "dá pra melhorar" in pensamentos:
-            continue
-```
-
----
-
-<div align="center">
-
-### sempre tem alguma coisa nova quebrando no meu PC ou no meu código.
-
-e provavelmente fui eu que causei.
-
-</div>
+<p align="center">
+  <b>build / measure / optimize / repeat</b><br>
+  <sub>Sempre existe alguma coisa nova quebrando no meu PC ou no meu código. E provavelmente fui eu que causei.</sub>
+</p>
