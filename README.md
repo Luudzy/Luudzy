@@ -77,13 +77,12 @@ Ideia → Protótipo → Testes → Benchmark → Otimização → Iteração
 ## Atividade no GitHub
 
 <p align="center">
-  <a href="https://github.com/Luudzy">
-    <img src="https://github-readme-stats.vercel.app/api?username=Luudzy&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=101827&amp;title_color=81E8D1&amp;text_color=DDE7F9&amp;icon_color=879BFF&amp;border_color=34435A&amp;border_radius=10" height="155" alt="Estatísticas públicas do GitHub de Luudzy" />
-  </a>
-  <a href="https://github.com/Luudzy?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luudzy&amp;layout=compact&amp;langs_count=6&amp;bg_color=101827&amp;title_color=81E8D1&amp;text_color=DDE7F9&amp;border_color=34435A&amp;border_radius=10" height="155" alt="Linguagens mais usadas nos repositórios públicos de Luudzy" />
+  <a href="https://github.com/Luudzy#js-contribution-activity-description">
+    <img src="./profile-assets/activity-2026-12-28.svg" width="100%" alt="Calendário público de contribuições em 28/12/2026: 31 contribuições nos últimos 12 meses. Clique para consultar a atividade atualizada." />
   </a>
 </p>
+
+<sub>O gráfico acima é um retrato datado; o calendário do GitHub é a fonte atualizada.</sub>
 
 <p align="center">
   <a href="https://github.com/Luudzy?tab=repositories">Explorar repositórios públicos</a> ·
